@@ -90,6 +90,11 @@ install(
   RUNTIME DESTINATION lib/${PROJECT_NAME}
 )
 
+install(PROGRAMS scripts/stop_at_clock.py
+  DESTINATION lib/${PROJECT_NAME}
+)
+
+
 ################################################################################
 # Macro for ament package
 ################################################################################

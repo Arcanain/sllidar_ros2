@@ -71,7 +71,7 @@ def generate_launch_description():
             package    = 'tf2_ros',
             executable = 'static_transform_publisher',
             output     = 'screen',
-            arguments  = ['0.0', '0.0', '0.2', '0.0', '0.0', '0.0', 'base_link', 'laser'],
+            arguments = ['-0.14', '0.0', '0.4', '0.0', '0.0', '0.0', 'base_link', 'laser'],
         ),
     ])
 
