@@ -24,10 +24,10 @@ public:
         obstacle_detected_pub = this->create_publisher<std_msgs::msg::Bool>("obstacle_detected", 10);
 
         // パラメータ初期化
-        threshold_ = 1.5;     // 外側円（上限半径）
+        threshold_ = 1.0;     // 外側円（上限半径）
         min_threshold_ = 0.5; // 内側円（下限半径）
-        y_min_ = -0.45;
-        y_max_ = 0.45;
+        y_min_ = -0.3;
+        y_max_ = 0.3;
         num_points_ = 30; // サンプリング数
     }
 
